@@ -1,19 +1,37 @@
 {
-  "name": "מדריד, ספרד – מידע למטייל",
-  "short_name": "מדריד",
-  "description": "מדריך מטייל למדריד: מפות, אתרים, מלונות, מטרו, מסעדות, מסלולים ועוד. יוצר: יעקב זוהר",
-  "lang": "he",
-  "dir": "rtl",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "any",
-  "background_color": "#fff3dc",
-  "theme_color": "#9b0d1f",
-  "launch_handler": { "client_mode": ["focus-existing", "auto"] },
-  "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
+ "id": "/Madrid",
+ "name": "מדריד, ספרד – מידע למטייל",
+ "short_name": "מדריד",
+ "description": "מדריד, ספרד – מידע למטייל",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "lang": "he",
+ "dir": "rtl",
+ "theme_color": "#b45309",
+ "background_color": "#fff8ec",
+ "categories": [
+  "travel"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
 }
